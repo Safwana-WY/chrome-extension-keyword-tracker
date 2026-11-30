@@ -22052,7 +22052,7 @@
     "nidjdackonjofdcclfbdcapbkgghcdjf": {
       "accessibility checker": 1,
       "wcag checker": 3,
-      "web accessibility": 7,
+      "web accessibility": 8,
       "ada compliance": 5,
       "accessibility audit": 7,
       "color contrast checker": null,
@@ -22074,7 +22074,7 @@
     "djcglbmbegflehmbfleechkjhmedcopn": {
       "accessibility checker": 2,
       "wcag checker": null,
-      "web accessibility": 6,
+      "web accessibility": 7,
       "ada compliance": null,
       "accessibility audit": null,
       "color contrast checker": null,
@@ -22089,14 +22089,14 @@
       "free accessibility extension": 5,
       "web accessibility testing": 6,
       "accessibility testing for developers": null,
-      "_users": null,
+      "_users": 60000,
       "_rating": 3.2,
-      "_reviews": null
+      "_reviews": 25
     },
     "lkcagbfjnkomcinoddgooolagloogehp": {
       "accessibility checker": 3,
       "wcag checker": null,
-      "web accessibility": 8,
+      "web accessibility": null,
       "ada compliance": null,
       "accessibility audit": null,
       "color contrast checker": null,
