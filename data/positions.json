@@ -24466,5 +24466,61 @@
       "_rating": 4.5,
       "_reviews": null
     }
+  },
+  "2026-12-25": {
+    "nidjdackonjofdcclfbdcapbkgghcdjf": {
+      "wcag checker": 1,
+      "web accessibility": 7,
+      "ada compliance": 6,
+      "accessibility audit": 10,
+      "color contrast checker": null,
+      "aria checker": null,
+      "_users": null,
+      "_rating": null,
+      "_reviews": null
+    },
+    "djcglbmbegflehmbfleechkjhmedcopn": {
+      "accessibility checker": 2,
+      "wcag checker": 10,
+      "web accessibility": 8,
+      "ada compliance": null,
+      "accessibility audit": null,
+      "color contrast checker": null,
+      "aria checker": null,
+      "_users": null,
+      "_rating": null,
+      "_reviews": null
+    },
+    "lkcagbfjnkomcinoddgooolagloogehp": {
+      "accessibility checker": 3,
+      "wcag checker": null,
+      "web accessibility": null,
+      "ada compliance": null,
+      "accessibility audit": null,
+      "color contrast checker": null,
+      "_users": null,
+      "_rating": null,
+      "_reviews": null
+    },
+    "jbbplnpkjmmeebjpijfedlgcdilocofh": {
+      "accessibility checker": 8,
+      "web accessibility": 1,
+      "ada compliance": 3,
+      "accessibility audit": null,
+      "color contrast checker": null,
+      "_users": null,
+      "_rating": null,
+      "_reviews": null
+    },
+    "mpobacholfblmnpnfbiomjkecoojakah": {
+      "accessibility checker": 5,
+      "wcag checker": null,
+      "web accessibility": null,
+      "ada compliance": null,
+      "accessibility audit": null,
+      "_users": null,
+      "_rating": null,
+      "_reviews": null
+    }
   }
 }
