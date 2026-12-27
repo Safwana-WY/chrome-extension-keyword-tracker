@@ -24549,5 +24549,64 @@
       "_rating": null,
       "_reviews": null
     }
+  },
+  "2026-12-27": {
+    "nidjdackonjofdcclfbdcapbkgghcdjf": {
+      "wcag checker": 1,
+      "web accessibility": 7,
+      "EAA compliance tool": 1,
+      "WCAG compliance tool": 4,
+      "ADA compliance checker": 2,
+      "accessibility": 2,
+      "_users": null,
+      "_rating": null,
+      "_reviews": null
+    },
+    "djcglbmbegflehmbfleechkjhmedcopn": {
+      "accessibility checker": 2,
+      "wcag checker": 9,
+      "EAA compliance tool": null,
+      "WCAG compliance tool": null,
+      "ADA compliance checker": 6,
+      "accessibility": 4,
+      "_users": null,
+      "_rating": null,
+      "_reviews": null
+    },
+    "lkcagbfjnkomcinoddgooolagloogehp": {
+      "accessibility checker": 3,
+      "wcag checker": null,
+      "accessibility testing": 3,
+      "EAA compliance tool": null,
+      "WCAG compliance tool": null,
+      "ADA compliance checker": 5,
+      "accessibility": 1,
+      "_users": null,
+      "_rating": null,
+      "_reviews": null
+    },
+    "jbbplnpkjmmeebjpijfedlgcdilocofh": {
+      "accessibility checker": 8,
+      "wcag checker": 6,
+      "accessibility testing": 2,
+      "EAA compliance tool": null,
+      "WCAG compliance tool": 1,
+      "ADA compliance checker": 3,
+      "accessibility": 7,
+      "_users": null,
+      "_rating": null,
+      "_reviews": null
+    },
+    "mpobacholfblmnpnfbiomjkecoojakah": {
+      "accessibility checker": 5,
+      "wcag checker": null,
+      "accessibility testing": null,
+      "EAA compliance tool": null,
+      "WCAG compliance tool": null,
+      "ADA compliance checker": null,
+      "_users": null,
+      "_rating": null,
+      "_reviews": null
+    }
   }
 }
